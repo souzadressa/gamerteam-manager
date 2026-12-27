@@ -1,7 +1,5 @@
 # GamerTeam Manager
 
-Projeto final do curso **Lógica de Programação com Javascript** do Programa Trilhas Inova (SECTI-MA), trilha Desenvolvimento Frontend.
-
 Sistema de console em JavaScript puro (Node.js) para gerenciar jogadores de um time de e-sports.
 
 ## Funcionalidades
