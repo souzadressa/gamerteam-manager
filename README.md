@@ -1,5 +1,7 @@
 # GamerTeam Manager
 
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+
 Projeto final do curso **Lógica de Programação com Javascript** do Programa Trilhas Inova (SECTI-MA), trilha Desenvolvimento Frontend.
 
 Sistema de console em JavaScript puro (Node.js) para gerenciar jogadores de um time de e-sports.
